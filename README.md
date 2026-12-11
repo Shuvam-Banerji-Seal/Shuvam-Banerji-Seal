@@ -33,7 +33,7 @@
   <a href="https://github.com/Shuvam-Banerji-Seal/My-CV/blob/main/Shuvam_Banerji_Seal_CV.pdf"><img src="assets/worldline/status.svg" width="100%" alt="Status window. Class: Alchemist-Sage (computational chemistry × AI). Guild: IISER Kolkata. Titles: UIDAI Data Hackathon 2026 1st prize, MeitY GENESIS co-founder ×2, Slashdot president, AAAI and ICWSM reviewer, FIRE 2026 track co-organizer." /></a>
 </p>
 
-**Lab log.** Final-year BS-MS at IISER Kolkata (chemistry major, computer-science minor, CGPA 8.2). I work where computational chemistry meets machine learning and information retrieval: DFT and molecular dynamics on one side, retrieval-augmented LLMs and how to evaluate them on the other. The MS thesis is where the two worldlines meet.
+**Lab log.** Final-year BS-MS at IISER Kolkata (chemistry major, computer-science minor, CGPA 8.1). I work where computational chemistry meets machine learning and information retrieval: DFT and molecular dynamics on one side, retrieval-augmented LLMs and how to evaluate them on the other. The MS thesis is where the two worldlines meet.
 
 - **Observing now:** MS thesis (Lean 4 × MoE for RNA) · SycoLex and the FIRE 2026 sycophancy track · Molecule3D
 - **Guilds founded:** [iFiNN](https://synapse-iiserk.github.io/) (AI fintech) and [UnderWater AI](https://underwater-ai.github.io/) (deep-tech), both funded by MeitY Startup Hub through GENESIS and incubated at RISE, IISER Kolkata
