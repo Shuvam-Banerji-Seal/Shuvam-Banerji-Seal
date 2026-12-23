@@ -311,7 +311,7 @@ def build_status():
         cx_ += wch + 8
 
     b.append(text(X, 358, "STATS", 10, C["dim"], 700, ls=3))
-    stats = [("3", "PAPERS", "+1 under review", C["amber"]), ("2", "DATASETS", "on Hugging Face", acc),
+    stats = [("3", "PAPERS", "ECIR, FIRE, TREC", C["amber"]), ("2", "DATASETS", "on Hugging Face", acc),
              ("2", "STARTUPS", "MeitY-funded", C["amber"]), ("4", "1ST PLACES", "incl. UIDAI '26", C["gold"]),
              ("2k+", "APP USERS", "IISERKonnect", acc)]
     bw = (W - 32 - X - 4 * 9.5) / 5
@@ -342,7 +342,7 @@ def build_status():
           "Isekai-style status window. Class: Alchemist-Sage (computational chemistry × AI). Guild: IISER Kolkata, "
           "BS-MS chemistry major with computer-science minor. Titles: UIDAI Data Hackathon 2026 1st prize, MeitY GENESIS "
           "co-founder of two startups, Slashdot president, AAAI and ICWSM reviewer, FIRE 2026 track co-organizer. "
-          "Stats: 3 papers plus 1 under review, 2 open datasets, 2 startups, 4 first places, 2000+ app users.",
+          "Stats: 3 papers, 2 open datasets, 2 startups, 4 first places, 2000+ app users.",
           defs=defs)
 
 

@@ -53,7 +53,7 @@
 | 2026 | **ECIR 2026** | AgriIR: A Scalable Framework for Domain-Specific Knowledge Retrieval · *first author* | [DOI](https://doi.org/10.1007/978-3-032-21324-2_37) · [arXiv](https://arxiv.org/abs/2604.16353) · [code](https://github.com/Shuvam-Banerji-Seal/AgriIR) · [data](https://huggingface.co/datasets/ShuvBan/AgriIR_dataset) |
 | 2025 | **FIRE 2025** | Hierarchical Opinion Classification using Large Language Models · *first author* | [paper](https://ceur-ws.org/Vol-4173/T10-3.pdf) |
 | 2024 | **TREC 2024** | IISERK@ToT_2024: Query Reformulation and Layered Retrieval for Tip-of-Tongue Items | [paper](https://trec.nist.gov/pubs/trec33/papers/IISER-K.tot.pdf) |
-| 2026 | CIKM 2026 Resource Track *(under review)* | SycoLex: A Cross-Jurisdictional Benchmark for Detecting Sycophancy in Legal Case Reasoning | [dataset](https://huggingface.co/datasets/ShuvBan/SycoLex) |
+| 2026 | Open dataset | SycoLex: A Cross-Jurisdictional Benchmark for Detecting Sycophancy in Legal Case Reasoning | [dataset](https://huggingface.co/datasets/ShuvBan/SycoLex) |
 | WIP | *to be submitted* | Computational Modeling of \[VO(SALIEP)(DTP)\] as a Water-Reducing Catalyst (DFT, B3LYP) | |
 
 ## Main Quest
